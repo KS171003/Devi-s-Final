@@ -1,0 +1,168 @@
+/* ===== Shipping & Returns Page ===== */
+
+/* Base policy styles (shared structure) */
+.policy-page {
+  padding-top: calc(var(--nav-height) + var(--space-8));
+  padding-bottom: var(--space-20);
+}
+
+.policy-header {
+  text-align: center;
+  margin-bottom: var(--space-12);
+}
+
+.policy-title {
+  font-size: var(--text-4xl);
+  letter-spacing: -0.03em;
+  margin-bottom: var(--space-3);
+}
+
+.policy-subtitle {
+  font-size: var(--text-base);
+  color: var(--color-text-light);
+}
+
+.policy-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.policy-section {
+  margin-bottom: var(--space-8);
+}
+
+.policy-section h2 {
+  font-size: var(--text-xl);
+  font-weight: 700;
+  margin-bottom: var(--space-4);
+  color: var(--color-text);
+}
+
+.policy-section p {
+  color: var(--color-text-light);
+  line-height: 1.8;
+  margin-bottom: var(--space-4);
+  font-size: var(--text-base);
+}
+
+.policy-section p:last-child {
+  margin-bottom: 0;
+}
+
+.policy-section a {
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  transition: color var(--transition-base);
+}
+
+.policy-section a:hover {
+  color: var(--color-accent-dark);
+}
+
+.policy-section strong {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+/* ===== Shipping-Specific Styles ===== */
+
+/* Highlight Cards */
+.shipping-highlights {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-5);
+  margin-bottom: var(--space-12);
+}
+
+.shipping-card {
+  background: var(--color-bg-card);
+  border-radius: var(--radius-xl);
+  padding: var(--space-6) var(--space-5);
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-base);
+}
+
+.shipping-card:hover {
+  transform: translateY(-4px);
+}
+
+.shipping-card svg {
+  color: var(--color-accent-dark);
+  margin-bottom: var(--space-3);
+}
+
+.shipping-card h3 {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-weight: 700;
+  margin-bottom: var(--space-1);
+  color: var(--color-text);
+}
+
+.shipping-card p {
+  font-size: var(--text-sm);
+  color: var(--color-text-light);
+  line-height: 1.5;
+}
+
+/* Info Box for charges */
+.shipping-info-box {
+  background: var(--color-bg-alt);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.info-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.info-row svg {
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.info-row div {
+  display: flex;
+  flex-direction: column;
+}
+
+.info-row strong {
+  color: var(--color-text);
+  font-weight: 600;
+  font-size: var(--text-base);
+}
+
+.info-row span {
+  color: var(--color-text-light);
+  font-size: var(--text-sm);
+  margin-top: 2px;
+}
+
+@media (max-width: 768px) {
+  .policy-title {
+    font-size: var(--text-3xl);
+  }
+
+  .policy-content {
+    max-width: 100%;
+  }
+
+  .shipping-highlights {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-4);
+  }
+}
+
+@media (max-width: 480px) {
+  .shipping-highlights {
+    grid-template-columns: 1fr;
+  }
+}

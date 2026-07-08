@@ -1,0 +1,118 @@
+/* ===== About Page ===== */
+.about-page {
+  padding-top: var(--nav-height);
+}
+
+.about-hero {
+  background: linear-gradient(135deg, var(--color-bg-alt) 0%, var(--color-bg) 100%);
+  padding: var(--space-20) 0;
+  text-align: center;
+}
+
+.about-hero-title {
+  font-size: var(--text-5xl);
+  margin-bottom: var(--space-4);
+  letter-spacing: -0.03em;
+}
+
+.about-hero-subtitle {
+  font-size: var(--text-lg);
+  color: var(--color-text-light);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.about-story-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1.5fr;
+  gap: var(--space-12);
+  align-items: center;
+}
+
+.about-story-img-wrap {
+  border-radius: var(--radius-2xl);
+  overflow: hidden;
+}
+
+.about-story-img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--radius-2xl);
+}
+
+.about-story-content h2 {
+  font-size: var(--text-3xl);
+  margin-bottom: var(--space-5);
+  letter-spacing: -0.02em;
+}
+
+.about-story-content p {
+  font-size: var(--text-base);
+  line-height: 1.8;
+  color: var(--color-text-light);
+  margin-bottom: var(--space-5);
+}
+
+.about-story-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* Values Section */
+.about-values-section {
+  background: var(--color-bg-alt);
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-8);
+  margin-top: var(--space-6);
+}
+
+.value-card {
+  background: var(--color-bg-card);
+  padding: var(--space-8) var(--space-6);
+  border-radius: var(--radius-xl);
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-base);
+}
+
+.value-card:hover {
+  transform: translateY(-5px);
+}
+
+.value-card svg {
+  color: var(--color-accent-dark);
+  margin-bottom: var(--space-5);
+}
+
+.value-card h3 {
+  font-family: var(--font-body);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  margin-bottom: var(--space-2);
+}
+
+.value-card p {
+  font-size: var(--text-sm);
+  color: var(--color-text-light);
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .about-hero-title {
+    font-size: var(--text-3xl);
+  }
+
+  .about-story-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+}
